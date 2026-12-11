@@ -1,6 +1,9 @@
 import os
 
 import pymysql
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Códigos de erro do MySQL que a API traduz para status HTTP
 ERRO_DUPLICADO = 1062        # UNIQUE violado (ex.: e-mail repetido)              -> 409

@@ -7,7 +7,7 @@ Qualquer pessoa pode consultar tutores e pets. Só funcionários autenticados po
 
 - Renato Lopes
 - Lucas Teixeira
-- Henrique moura
+- Henrique Moura
 
 ## Como rodar
 
