@@ -28,7 +28,7 @@ Qualquer pessoa pode consultar tutores e pets. Só funcionários autenticados po
    pip install -r requirements.txt
    ```
 
-3. **Confira a conexão com o banco.** Por padrão a API conecta em `localhost:3306` com usuário `root` e senha `ceub123456`.
+3. **Confira a conexão com o banco.** Por padrão a API conecta em `localhost:3306` com usuário `root` e senha.
    Se o seu MySQL for diferente, defina as variáveis de ambiente `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD` e `DB_NAME` antes de iniciar. Por exemplo, no PowerShell: `$env:DB_PASSWORD = "minha-senha"`.
 
 4. **Inicie a API:**
