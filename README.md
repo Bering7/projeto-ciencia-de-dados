@@ -1,4 +1,4 @@
-# API PetCare — Trabalho 2 (FastAPI)
+# API PetCare (FastAPI)
 
 API REST da clínica veterinária PetCare, feita com FastAPI, PyMySQL e MySQL.
 Qualquer pessoa pode consultar tutores e pets. Só funcionários autenticados por token podem cadastrar, alterar e excluir.
